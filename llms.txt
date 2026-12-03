@@ -17,11 +17,12 @@ Marco normativo que aplicamos: DL 1062 (Ley de Inocuidad de los Alimentos), DS 0
 
 ## Guías
 
-- [Índice de guías](https://foodtrackingperu.com/guias/): las cuatro guías técnicas sobre DIGESA, plan HACCP y layout de planta en un solo lugar.
+- [Índice de guías](https://foodtrackingperu.com/guias/): las cinco guías técnicas sobre diseño sanitario, layout de planta, DIGESA y plan HACCP en un solo lugar.
 - [Qué revisa DIGESA en tu planta hoy](https://foodtrackingperu.com/guias/que-revisa-digesa-en-tu-planta.html): se obtiene la Validación Técnica Oficial del Plan HACCP o el Certificado PGH, y hay inspecciones sanitarias inopinadas. Incluye los requisitos de infraestructura del DS 007-98-SA, artículo por artículo.
 - [Registro sanitario DIGESA (RSA) de alimentos: requisitos, costo y pasos](https://foodtrackingperu.com/guias/registro-sanitario-digesa-alimentos.html): qué alimentos lo necesitan, qué contiene el expediente, cómo se tramita en la VUCE, plazo de 7 días hábiles según DIGESA, vigencia de 5 años y reinscripción, con artículos del DS 007-98-SA.
 - [Plan HACCP DIGESA: validación técnica oficial](https://foodtrackingperu.com/guias/plan-haccp-validacion-tecnica-oficial-digesa.html): qué es y cómo se obtiene. Los 7 principios y 12 pasos, los 14 puntos que contiene el plan, el trámite de validación ante DIGESA con artículos de la RM 449-2006/MINSA, y qué cambió en costo y vigencia.
 - [Layout y distribución de planta de alimentos](https://foodtrackingperu.com/guias/layout-distribucion-planta-alimentos.html): levantamiento de medidas, prueba de tu propuesta en el local real, revisión de flujos y plano con cotas antes de construir.
+- [Diseño sanitario de plantas de alimentos](https://foodtrackingperu.com/guias/diseno-sanitario-plantas-alimentos.html): normas que aplican (DS 007-98-SA, DS 004-2014-SA, RM 449-2006/MINSA y Codex CXC 1-1969), qué debe mostrar el plano, criterios de diseño en orden y doce preguntas para revisar el plano antes de construir.
 
 ## Contacto
 
