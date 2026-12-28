@@ -188,15 +188,6 @@
     autos.forEach(v => vio.observe(v));
   }
 
-  /* ---------- servicios: el panel elegido se expande ---------- */
-  const svcItems = $('.svc > li');
-  const wideSvc = matchMedia('(min-width:901px)');
-  svcItems.forEach(li => {
-    const pick = () => { if (!wideSvc.matches) return; svcItems.forEach(o => o.classList.toggle('on', o === li)); };
-    li.addEventListener('mouseenter', pick);
-    li.addEventListener('focusin', pick);
-  });
-
   /* ---------- cursor sobre proyectos ---------- */
   const cur = document.querySelector('.cur');
   if (cur && fine && !reduce && media.length) {
