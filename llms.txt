@@ -14,7 +14,7 @@ Marco normativo que aplicamos: DL 1062 (Ley de Inocuidad de los Alimentos), DS 0
 - [Trámite de registro sanitario DIGESA](https://foodtrackingperu.com/servicios/tramite-registro-sanitario-digesa.html): revisión de fórmula, análisis y etiqueta, preparación y presentación del expediente en la VUCE y seguimiento de observaciones hasta obtener el código. Los análisis de laboratorio se pagan aparte.
 - [Validación HACCP, certificado PGH y trámites DIGESA](https://foodtrackingperu.com/servicios/regulacion.html): validación técnica oficial del Plan HACCP, certificado de Principios Generales de Higiene (PGH), revisión de etiquetas y certificados de exportación.
 - [Digitalización de registros BPM y HACCP](https://foodtrackingperu.com/servicios/transformacion-digital.html): registros BPM y HACCP del papel a la nube, con firmas, versiones y acceso desde cualquier dispositivo.
-- [Auditoría y capacitación en BPM y HACCP](https://foodtrackingperu.com/servicios/auditoria.html): diagnóstico GAP, pre-auditorías y capacitación in-company en BPM y HACCP.
+- [Auditoría y capacitación en BPM y HACCP](https://foodtrackingperu.com/servicios/auditoria.html): auditoría diagnóstica (GAP), pre-auditorías, auditoría de proveedores y capacitación in-company en BPM y HACCP con certificado de asistencia.
 
 ## Guías
 
