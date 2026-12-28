@@ -60,5 +60,5 @@ if(formEl)formEl.addEventListener('submit',e=>{
   setTimeout(()=>{ok.style.display='none';},8000);});
 if(formEl)formEl.acepto.addEventListener('change',()=>formEl.acepto.setCustomValidity(''));
 document.getElementById('y').textContent=new Date().getFullYear();
-const pre={gestion:0,'ingenieria-3d':1,regulacion:2,digital:5,capacitacion:3};
-const q=new URLSearchParams(location.search).get('s');if(formEl&&q in pre)formEl.servicio.selectedIndex=pre[q];
+// ?s=clave marca la opción del formulario que lleva esa clave en data-s
+const q=new URLSearchParams(location.search).get('s');if(formEl&&q){const i=[...formEl.servicio.options].findIndex(o=>o.dataset.s===q);if(i>=0)formEl.servicio.selectedIndex=i;}

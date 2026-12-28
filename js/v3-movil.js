@@ -8,7 +8,7 @@
   const mq = matchMedia('(max-width:860px)');
   const root = document.documentElement;
   const buzz = ms => { try { if (!reduce && navigator.vibrate) navigator.vibrate(ms); } catch (e) {} };
-  const WA = 'https://wa.me/51952255734';
+  const WA = 'https://wa.me/51952255734?text=Hola%20Food%20Tracking%2C%20vi%20su%20web%20y%20quiero%20hacer%20una%20consulta.%0AServicio%3A%20%0AProducto%3A%20%0ACiudad%3A%20';
   const WA_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg>';
   const NAMES = { inicio: 'Planta 3D', proyectos: 'Proyectos', cine: 'Recorrido', servicios: 'Servicios', ingenieria: 'Simulación', digital: 'Registros', metodo: 'Método', nosotros: 'Nosotros', faq: 'Preguntas', contacto: 'Contacto' };
   const IDS = Object.keys(NAMES);
@@ -20,7 +20,7 @@
 
   /* ---------- menú a pantalla completa ---------- */
   function buildMenu() {
-    const items = [['Proyectos', '#proyectos'], ['Servicios', '#servicios'], ['Guías', 'guias/index.html'], ['Simulación', '#ingenieria'], ['Registros', '#digital'], ['Nosotros', '#nosotros'], ['Contacto', '#contacto']];
+    const items = [['Proyectos', '#proyectos'], ['Servicios', '#servicios'], ['Guías', 'guias/index.html'], ['Simulación', '#ingenieria'], ['Registros digitales', '#digital'], ['Nosotros', '#nosotros'], ['Contacto', '#contacto']];
     mnav = document.createElement('div');
     mnav.className = 'v3-mnav'; mnav.id = 'mnav';
     mnav.setAttribute('role', 'dialog'); mnav.setAttribute('aria-modal', 'true'); mnav.setAttribute('aria-label', 'Menú'); mnav.setAttribute('aria-hidden', 'true');
